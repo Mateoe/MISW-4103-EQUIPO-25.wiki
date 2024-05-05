@@ -25,8 +25,7 @@ Funcionalidades:
 
 Las herramientas que se utilizaron para las pruebas E2E fueron Puppeteer y Kraken es por ello que a continuación se los pros y contras de las herramientas utilizadas.
 
-# Kraken
-
+### Kraken
 Pros
 * Es multiplataforma pues sirve con aplicaciones móviles para Android y aplicaciones WEB.
 * Basado en Node.js
@@ -36,7 +35,7 @@ Contras
 * La curva de aprendizaje es alta.
 * La herramienta cuenta 
 
-# Puppeteer
+#### Puppeteer
 Pros
 * Hay una gran comunidad detrás de la herramienta.
 * Basado en Node.js
