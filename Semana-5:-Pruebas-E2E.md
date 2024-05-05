@@ -19,6 +19,11 @@ Funcionalidades:
 3. Crear un Post.
 4. Crear un Post con Acceso a solo la membresía.
 5. Crear un post y que este se publique para la próxima semana.
+6. Crear un tag y validar que exista en la lista de tags.
+7. Editar el slug de un tag y validar que su valor cambia en la lista de tags.
+8. Eliminar un tag y validar que se elimina de la lista de tags.
+9. Crear un miembro y validar que exista en la lista de miembros.
+10. Eliminar un miembro y validar que se eliminar de la lista de miembros.
 
 
 ## Pros y Contras de las herramientas
