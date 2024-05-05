@@ -4,7 +4,7 @@
 
 Funcionalidades:
 
-* Membresía
+* Membresía(Tier)
 * Posts
 * Paginas
 * Perfil
@@ -14,7 +14,7 @@ Funcionalidades:
 
 ## Escenarios De Pruebas
 
-1. Crear una membresía premium
+1. Crear una membresía (Tier)
 2. Crea un descuento a una membresía.
 3. Crear un Post.
 4. Crear un Post con Acceso a solo la membresía.
