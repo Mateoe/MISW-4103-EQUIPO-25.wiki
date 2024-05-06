@@ -28,6 +28,7 @@ Funcionalidades:
 12. Eliminar una pagina.
 13. Editar una pagina.
 14. Editar el nombre de perfil.
+15. Editar ubicacion del perfil.
 
 
 ## Pros y Contras de las herramientas
