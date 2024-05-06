@@ -18,7 +18,7 @@ Funcionalidades:
 2. Crea un descuento a una membresía.
 3. Crear un Post.
 4. Crear un Post con Acceso a solo la membresía.
-5. Crear un post y que este se publique para la próxima semana.
+5. Crear un post con Un tag.
 6. Crear un tag y validar que exista en la lista de tags.
 7. Editar el slug de un tag y validar que su valor cambia en la lista de tags.
 8. Eliminar un tag y validar que se elimina de la lista de tags.
