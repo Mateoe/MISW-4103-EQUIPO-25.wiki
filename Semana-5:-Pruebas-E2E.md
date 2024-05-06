@@ -24,6 +24,10 @@ Funcionalidades:
 8. Eliminar un tag y validar que se elimina de la lista de tags.
 9. Crear un miembro y validar que exista en la lista de miembros.
 10. Eliminar un miembro y validar que se eliminar de la lista de miembros.
+11. Crear una pagina y publicarla.
+12. Eliminar una pagina.
+13. Editar una pagina.
+14. Editar el nombre de perfil.
 
 
 ## Pros y Contras de las herramientas
