@@ -10,7 +10,7 @@
 * Miembros: permite agregar y gestionar a los diferentes miembros y colaboradores del sitio.
 
 
-## Escenarios De Pruebas E2E ejecutados
+## Escenarios de Pruebas E2E ejecutados
 
 1. Crear una membresía (Tier)
 2. Crea un descuento a una membresía.
@@ -28,7 +28,7 @@
 14. Editar el nombre de perfil.
 15. Editar ubicacion del perfil.
 
-## Escenarios De Pruebas para la regresión visual ejecutados:
+## Escenarios de Pruebas para la regresión visual ejecutados:
 
 1. Eliminar una pagina.
 2. Editar una pagina.
