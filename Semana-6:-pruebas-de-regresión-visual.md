@@ -37,26 +37,27 @@
 5. Eliminar un tag y validar que se elimina de la lista de tags.
 
 
-##BackstopJS
-# Pros:
+# BackstopJS
+## Pros:
 
 * Fácil instalación y configuración: Una vez que se entiende cómo realizar las pruebas sobre imágenes y no sobre escenarios completos programados en BackstopJS.
 * Creación automática de los reportes HTML: Genera reportes en un formato amigable y fácil de interpretar.
 * Fácil personalización del umbral de diferencias aceptado: Permite ajustar la sensibilidad de las pruebas de acuerdo a las necesidades específicas del proyecto.
 * Automatización de Interacciones Complejas: Ideal para probar funcionalidades dinámicas en Ghost, simulando interacciones del usuario como la creación de posts y configuraciones de la interfaz.
 
-##Contras:
+## Contras:
 
 * Creación de un servidor para almacenar imágenes: Se requiere configurar un servidor donde almacenar las imágenes base para las pruebas, lo que puede complicar la configuración inicial.
 * Poca documentación para comparar con imágenes directas: Hay limitada información sobre cómo usar BackstopJS con imágenes en lugar de escenarios programados, lo que puede dificultar su adopción.
 * Necesidad de múltiples comandos para ejecutar pruebas: Los usuarios deben ejecutar varios comandos para realizar una prueba completa, lo que puede ser tedioso.
-##Resemble.js
-#Pros:
+
+# Resemble.js
+## Pros:
 
 * Integración y uso simple: Resemble.js se puede integrar fácilmente en cualquier proyecto Node.js y es sencillo de usar para comparar visualmente dos imágenes.
 * Eficiente para pruebas rápidas de cambios visuales: Es muy útil para detectar cambios en elementos específicos de la interfaz de Ghost, como ajustes en el diseño de temas o actualizaciones de componentes.
 * Bajo consumo de recursos: Al ser una herramienta más ligera que BackstopJS, consume menos recursos del sistema, lo cual es ventajoso en entornos con recursos limitados.
-#Contras:
+## Contras:
 
 * Limitado a comparaciones de imágenes estáticas: No soporta la automatización de interacciones del usuario ni captura de pantallas automáticamente, lo cual limita su uso a comparaciones entre imágenes preexistentes.
 * Dependiente de la calidad de las imágenes de entrada: Las pruebas pueden verse afectadas si las imágenes no están perfectamente alineadas o varían en tamaño, lo que requiere preparación y mantenimiento constante de las imágenes base.
