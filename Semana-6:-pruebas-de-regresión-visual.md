@@ -43,7 +43,7 @@
 * Fácil instalación y configuración: Una vez que se entiende cómo realizar las pruebas sobre imágenes y no sobre escenarios completos programados en BackstopJS.
 * Creación automática de los reportes HTML: Genera reportes en un formato amigable y fácil de interpretar.
 * Fácil personalización del umbral de diferencias aceptado: Permite ajustar la sensibilidad de las pruebas de acuerdo a las necesidades específicas del proyecto.
-* Automatización de Interacciones Complejas: Ideal para probar funcionalidades dinámicas en Ghost, simulando interacciones del usuario como la creación de posts y configuraciones de la interfaz.
+* Medición automática de cambios en la interfaz teniendo en cuenta cambios complejos de detectar para el ojo humano en termino de tamaños y distribuciones de los componentes.
 
 ## Contras:
 
