@@ -1,6 +1,7 @@
 # Semana 6
 
-#Link a video de explicación de procedimiento realizado
+# Link a video de explicación de procedimiento realizado
+
 https://youtu.be/LydpLqPg7ZE
 
 ## Funcionalidades Bajo pruebas
