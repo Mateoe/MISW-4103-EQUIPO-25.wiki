@@ -35,6 +35,9 @@
 3. Crear un tag y validar que exista en la lista de tags.
 4. Editar el slug de un tag y validar que su valor cambia en la lista de tags.
 5. Eliminar un tag y validar que se elimina de la lista de tags.
+6. Crear un post con Un tag.
+7. Crear un Post.
+8. Editar el nombre de perfil.
 
 
 # BackstopJS
