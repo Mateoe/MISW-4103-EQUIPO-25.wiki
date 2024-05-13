@@ -38,6 +38,8 @@
 6. Crear un post con Un tag.
 7. Crear un Post.
 8. Editar el nombre de perfil.
+9. Editar ubicacion del perfil.
+
 
 
 # BackstopJS
