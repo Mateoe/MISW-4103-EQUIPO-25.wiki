@@ -1,5 +1,8 @@
 # Semana 6
 
+#Link a video de explicación de procedimiento realizado
+https://youtu.be/LydpLqPg7ZE
+
 ## Funcionalidades Bajo pruebas
 
 * Membresía(Tier): permite crear un tipo de membresía personalizada.
