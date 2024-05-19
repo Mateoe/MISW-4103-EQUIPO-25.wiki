@@ -70,6 +70,3 @@ Con el objetivo de realizar las 90 pruebas propuestas (se aclara que son 90 porq
 > * A cada prueba por parámetro se le pasa una sentencia de faker creando el dato aleatorio necesario para la prueba, garantizando que los datos se vayan generando de forma aleatoria a medida que se ejecuta cada escenario.
 
 Con lo anterior se realizó la implementación de los 32 escenarios bajo 3 pools de datos diferentes, dando como resultado 96 pruebas ejecutadas, las cuales superan el total de 90 establecidas para un equipo de 3 personas.
-
-Issues
-* No se debería poder cambiar el nombre y que este quede en blanco.
