@@ -19,7 +19,7 @@ En el Readme del proyecto se presentan las instrucciones de ejecución de las si
 
 # Video
 
-En el siguiente enlace puede ser consultado el video que contiene la descripción y análisis del trabajo desarrollado: [Video]()
+En el siguiente enlace puede ser consultado el video que contiene la descripción y análisis del trabajo desarrollado: [Video](https://www.youtube.com/watch?v=NIOPdhxLn5U&ab_channel=julianoliveros)
 
 # Reporte de incidencias
 
