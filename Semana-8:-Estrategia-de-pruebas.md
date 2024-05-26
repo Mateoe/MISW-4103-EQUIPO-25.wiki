@@ -1,6 +1,6 @@
 # Estrategia de pruebas
 
-A continuación se presenta el documento que detalla toda ala estrategia de pruebas propuesta para las 8 semanas siguientes:
+A continuación se presenta el documento que detalla toda la estrategia de pruebas propuesta para las 8 semanas siguientes:
 
 [estrategia-pruebas.pdf](https://github.com/Mateoe/MISW-4103-EQUIPO-25/files/15445278/estrategia-pruebas.pdf)
 
